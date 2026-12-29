@@ -39,3 +39,7 @@ You can also just paste a YouTube link and ask about it.
 - Transcripts cover speech only, and can contain mistakes.
 - Each sheet of frames is a large image and uses tokens. Shorter time ranges cost less.
 - For local files, frames and speech are processed on your computer. The frames and transcript Claude reads become part of your conversation with Claude.
+
+## License
+
+[MIT](LICENSE)
