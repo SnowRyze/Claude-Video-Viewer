@@ -1,0 +1,14 @@
+{
+  "name": "video-reader",
+  "description": "Lets Claude read videos as timestamped frames and transcripts",
+  "owner": {
+    "name": "SnowRyze"
+  },
+  "plugins": [
+    {
+      "name": "video-reader",
+      "source": "./plugins/video-reader",
+      "description": "Read videos, from YouTube, files or direct links, as timestamped frames and transcripts"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "video-reader",
+  "description": "Read videos, from YouTube, files or direct links, as timestamped frames and transcripts",
+  "version": "0.5.0"
+}
